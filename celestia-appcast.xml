@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.101.0</title>
+      <pubDate>Sat, 28 Nov 2026 17:39:50 -0600</pubDate>
+      <sparkle:version>202611281736</sparkle:version>
+      <sparkle:shortVersionString>1.101.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>person_settings accepts guide.enabled, so turning Tesseract's guide tips off on one device turns them off on all (stage VA.7). (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.101.0/Celestia-1.101.0.dmg" length="8634562" type="application/octet-stream" sparkle:edSignature="6agxcDkqmL4g6H4JKsADmXR1DACNz2VaJAfhwT7ZsYNhmq8461YyIXQ8mDjVxzWGzbGz0j02MapK5hNIboSVBg==" />
+    </item>
+    <item>
       <title>Version 1.100.0</title>
       <pubDate>Sat, 28 Nov 2026 14:59:47 -0600</pubDate>
       <sparkle:version>202611281453</sparkle:version>
