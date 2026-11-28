@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.100.0</title>
+      <pubDate>Sat, 28 Nov 2026 14:59:47 -0600</pubDate>
+      <sparkle:version>202611281453</sparkle:version>
+      <sparkle:shortVersionString>1.100.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Stage VA.1: being_anatomy (a Being's folder by part, with each memory kind's explainer), soul_write (Isaiah's edits from Tesseract: BEING.md compiled first, Tier 2 lines stamped and kept by the dream), exam_run (refused at 85 % of the 5-hour limit); contract 23 (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.100.0/Celestia-1.100.0.dmg" length="8634315" type="application/octet-stream" sparkle:edSignature="JbdIfqCB5/n3u45Ejt7L6CpQwnt+R0VHYdrOLShbuAwQb+h84qpom2ULv/EotOy+kyuJKSP40ByNq8ZGxgaRBQ==" />
+    </item>
+    <item>
       <title>Version 1.99.1</title>
       <pubDate>Sat, 28 Nov 2026 12:00:38 -0600</pubDate>
       <sparkle:version>202611281159</sparkle:version>
