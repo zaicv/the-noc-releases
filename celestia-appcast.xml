@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.105.0</title>
+      <pubDate>Sun, 29 Nov 2026 13:37:54 -0600</pubDate>
+      <sparkle:version>202611291332</sparkle:version>
+      <sparkle:shortVersionString>1.105.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Claude parity (CP): model, effort and mode change on the running session; pasted text is kept at home; pinned threads are canonical; thread streams say when a replay ends; a first message sent again makes no second thread (contract 27) (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.105.0/Celestia-1.105.0.dmg" length="8687939" type="application/octet-stream" sparkle:edSignature="biI2HAVfeCcybo3HqdHBcrwfHF1KsdDXwd7L+pmCQ7254f2tq7Pg7QSPwirvvyz+mP4rRFCdjTrROMIE4TC9DQ==" />
+    </item>
+    <item>
       <title>Version 1.104.0</title>
       <pubDate>Sun, 29 Nov 2026 05:19:56 -0600</pubDate>
       <sparkle:version>202611290514</sparkle:version>
