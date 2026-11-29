@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.102.1</title>
+      <pubDate>Sun, 29 Nov 2026 00:44:55 -0600</pubDate>
+      <sparkle:version>202611290043</sparkle:version>
+      <sparkle:shortVersionString>1.102.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>One service, one store (T3a): every thread lives in the vault (plain Claude, project chats and Phoebe Mind move in at start, ids kept); being_say is the front door for send_to_agent and glance_ask; being.state; contract 24. Soak gate skipped on Isaiah's word: drill 28 red as on 1.101.0; thread drills and rollback run by hand. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.102.1/Celestia-1.102.1.dmg" length="8660455" type="application/octet-stream" sparkle:edSignature="mNj0sNeg2DZQD4rVbVr1N5TNsopTGo+2+3+kqPGpLzK+YMX+laqqbahWVNRK8cfCDBWr3Annr+Bs3gpJLWP2BQ==" />
+    </item>
+    <item>
       <title>Version 1.101.0</title>
       <pubDate>Sat, 28 Nov 2026 17:39:50 -0600</pubDate>
       <sparkle:version>202611281736</sparkle:version>
