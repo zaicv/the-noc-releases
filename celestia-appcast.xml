@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.104.0</title>
+      <pubDate>Sun, 29 Nov 2026 05:19:56 -0600</pubDate>
+      <sparkle:version>202611290514</sparkle:version>
+      <sparkle:shortVersionString>1.104.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>The checklist (T6): rename, pin, archive, delete, fork and rewind a conversation; search every thread's words; unread marks; titles after the first reply; model and permission mode change without a restart. Contract 26. Soak gate skipped on Isaiah's word; drills and rollback run by hand. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.104.0/Celestia-1.104.0.dmg" length="8670230" type="application/octet-stream" sparkle:edSignature="mhULdITaYX2IKmyd2aZ76pCTjD0TaO8EhLQizxz48UEa4Dl51QHkbwwjAE7whqvh3WGr/W/HtR/wSKaGYRxNCw==" />
+    </item>
+    <item>
       <title>Version 1.103.0</title>
       <pubDate>Sun, 29 Nov 2026 02:28:08 -0600</pubDate>
       <sparkle:version>202611290223</sparkle:version>
