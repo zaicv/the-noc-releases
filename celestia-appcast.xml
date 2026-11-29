@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.103.0</title>
+      <pubDate>Sun, 29 Nov 2026 02:28:08 -0600</pubDate>
+      <sparkle:version>202611290223</sparkle:version>
+      <sparkle:shortVersionString>1.103.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>One client object (K): thread updates name the waiting ask; a retried message id is never run twice; recall searches a Being's own threads first (household on request) with turn details. Contract 25. Soak gate skipped on Isaiah's word; thread drills and rollback run by hand. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.103.0/Celestia-1.103.0.dmg" length="8667073" type="application/octet-stream" sparkle:edSignature="aaune0kE8pbD0cho0Rgvc2IwiCAc3vbLbS8tRNeph5mUmtuhS6cZzb8unPMtF7W7K4naYKkSIM674WDyLqe3CA==" />
+    </item>
+    <item>
       <title>Version 1.102.1</title>
       <pubDate>Sun, 29 Nov 2026 00:44:55 -0600</pubDate>
       <sparkle:version>202611290043</sparkle:version>
