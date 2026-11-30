@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.106.0</title>
+      <pubDate>Sun, 29 Nov 2026 19:54:02 -0600</pubDate>
+      <sparkle:version>202611291951</sparkle:version>
+      <sparkle:shortVersionString>1.106.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>A thread moves to the heart you pick: choosing another heart on an existing thread switches it between turns, briefed with the conversation, with a seam saying it was your choice (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.106.0/Celestia-1.106.0.dmg" length="8688218" type="application/octet-stream" sparkle:edSignature="QomdKIsglWw5LocHDVCqwWlKb8RNi8oKNaBUJrzw+ktHaeEMVBTsDukUv9zKYFUXTzN3VkCSlKg7NMYqmBZuBQ==" />
+    </item>
+    <item>
       <title>Version 1.105.0</title>
       <pubDate>Sun, 29 Nov 2026 13:37:54 -0600</pubDate>
       <sparkle:version>202611291332</sparkle:version>
