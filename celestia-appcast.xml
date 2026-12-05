@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.109.0</title>
+      <pubDate>Sat, 05 Dec 2026 10:07:19 -0600</pubDate>
+      <sparkle:version>202612051003</sparkle:version>
+      <sparkle:shortVersionString>1.109.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>While a spoken answer is on its way she tells you: a thinking line, what she is actually checking, and when it is taking a while (edit them in Phoebe/Beings/_shared/WAITING.md). The "Mm-hm" nod is gone. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.109.0/Celestia-1.109.0.dmg" length="8777144" type="application/octet-stream" sparkle:edSignature="d6oA4Rfdi7sC2BfkzKulahgTGmSe2dF4Q7XLY50rqSM0RJXb5/q0pPGhxJ2h0FzorLivhYndnvwSsP9Hjq6CCg==" />
+    </item>
+    <item>
       <title>Version 1.108.0</title>
       <pubDate>Sat, 05 Dec 2026 09:16:28 -0600</pubDate>
       <sparkle:version>202612050912</sparkle:version>
