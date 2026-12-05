@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.107.0</title>
+      <pubDate>Fri, 04 Dec 2026 22:54:45 -0600</pubDate>
+      <sparkle:version>202612042250</sparkle:version>
+      <sparkle:shortVersionString>1.107.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Threads move to each Being's Memory (one record), faster thread search, Pocket TTS voices, rewind restores files, voice bound to a thread, daemon freeze fixes (contract 28) (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.107.0/Celestia-1.107.0.dmg" length="8754891" type="application/octet-stream" sparkle:edSignature="W9iEK4/QURba2C4MSj9L04rZSE1Af6N8a0HsDPK5ksJb/neEwNqqehvZF6BM0VPKkZ6LwmkpNK7LZu9ewdkhCg==" />
+    </item>
+    <item>
       <title>Version 1.106.1</title>
       <pubDate>Fri, 04 Dec 2026 20:06:07 -0600</pubDate>
       <sparkle:version>202612042002</sparkle:version>
