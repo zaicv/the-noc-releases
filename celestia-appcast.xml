@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.110.0</title>
+      <pubDate>Sat, 05 Dec 2026 10:15:54 -0600</pubDate>
+      <sparkle:version>202612051011</sparkle:version>
+      <sparkle:shortVersionString>1.110.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Tell it how to say your words: the table in Phoebe/Person/pronunciation.md is used by every voice. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.110.0/Celestia-1.110.0.dmg" length="8788273" type="application/octet-stream" sparkle:edSignature="dvrYtA73PiD42n6qtNVpKSzPfqrJvc9pXpGKq6x8vT2uMCSK4PI/kke0lOCeY7YYxxS+cYThAtODqJacgXAbAg==" />
+    </item>
+    <item>
       <title>Version 1.109.0</title>
       <pubDate>Sat, 05 Dec 2026 10:07:19 -0600</pubDate>
       <sparkle:version>202612051003</sparkle:version>
