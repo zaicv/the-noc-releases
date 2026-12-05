@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.115.0</title>
+      <pubDate>Sat, 05 Dec 2026 15:06:35 -0600</pubDate>
+      <sparkle:version>202612051502</sparkle:version>
+      <sparkle:shortVersionString>1.115.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Replies mark which dates and numbers were checked against what was read; spoken ones say From memory when they weren't. A Being can use its own model for spoken turns. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.115.0/Celestia-1.115.0.dmg" length="8816925" type="application/octet-stream" sparkle:edSignature="zeekP/prrzJVx0kRKPf7AhnY24CmvRoNk6aMQKs9zzXQG/cYJ44XaV0jFkIp8LWPSipDiqP9RK5lk8+9WyM9AQ==" />
+    </item>
+    <item>
       <title>Version 1.114.0</title>
       <pubDate>Sat, 05 Dec 2026 14:27:27 -0600</pubDate>
       <sparkle:version>202612051423</sparkle:version>
