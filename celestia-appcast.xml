@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.108.0</title>
+      <pubDate>Sat, 05 Dec 2026 09:16:28 -0600</pubDate>
+      <sparkle:version>202612050912</sparkle:version>
+      <sparkle:shortVersionString>1.108.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Voice starts answering sooner; talking on a second device moves the conversation there; never-mind and goodbye answer the same everywhere; a test run can no longer sign out your Beings. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.108.0/Celestia-1.108.0.dmg" length="8765727" type="application/octet-stream" sparkle:edSignature="TVeZxuX9pR+VMCPhYRSjjpK4PPPiXKWlkeon2WAYi35KgZvY51nTnH9CmR2XE9ToChaPAnZ0N8SWkAP4CWN1AA==" />
+    </item>
+    <item>
       <title>Version 1.107.0</title>
       <pubDate>Fri, 04 Dec 2026 22:54:45 -0600</pubDate>
       <sparkle:version>202612042250</sparkle:version>
