@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.106.1</title>
+      <pubDate>Fri, 04 Dec 2026 20:06:07 -0600</pubDate>
+      <sparkle:version>202612042002</sparkle:version>
+      <sparkle:shortVersionString>1.106.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Threads: the closing note (open loops to NOW.md) no longer shows as 'Used soul note' and 'done' in the transcript. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.106.1/Celestia-1.106.1.dmg" length="8703394" type="application/octet-stream" sparkle:edSignature="iHSS64J3JucD/yHgFYcXiQf5oXZsJY9HOUvD531DyuyoxroS0yKixfhl1nHfoXdJAMtmFM8hD1HN6Gqm5TvvDA==" />
+    </item>
+    <item>
       <title>Version 1.106.0</title>
       <pubDate>Sun, 29 Nov 2026 19:54:02 -0600</pubDate>
       <sparkle:version>202611291951</sparkle:version>
