@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.116.0</title>
+      <pubDate>Sat, 05 Dec 2026 16:04:33 -0600</pubDate>
+      <sparkle:version>202612051600</sparkle:version>
+      <sparkle:shortVersionString>1.116.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Phoebe's earlier Mind talks can be brought into her main thread; their old links still open. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.116.0/Celestia-1.116.0.dmg" length="8817460" type="application/octet-stream" sparkle:edSignature="3kzJfuA8hJAirMKhg0uXSvZM+uHzgCfeTQwkLp/KipvmeBrnAjl8/6GPAjsDGPdHLPvBHJdJYovkKxLytWCuCw==" />
+    </item>
+    <item>
       <title>Version 1.115.0</title>
       <pubDate>Sat, 05 Dec 2026 15:06:35 -0600</pubDate>
       <sparkle:version>202612051502</sparkle:version>
