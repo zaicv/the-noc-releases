@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.111.0</title>
+      <pubDate>Sat, 05 Dec 2026 10:35:00 -0600</pubDate>
+      <sparkle:version>202612051031</sparkle:version>
+      <sparkle:shortVersionString>1.111.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Say "pronounce X like Y" and it is remembered (and can be undone). Words your devices mishear are put right, and a correction offers to remember it. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.111.0/Celestia-1.111.0.dmg" length="8801087" type="application/octet-stream" sparkle:edSignature="rGmF5ARiQkClNgDI1lSc0db/QOJaTney50BfOje303UedpRw+v91bmz5GzFDeCO4EuqvxKoIozgSdvHxME1tAQ==" />
+    </item>
+    <item>
       <title>Version 1.110.0</title>
       <pubDate>Sat, 05 Dec 2026 10:15:54 -0600</pubDate>
       <sparkle:version>202612051011</sparkle:version>
