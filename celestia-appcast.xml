@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.119.0</title>
+      <pubDate>Sun, 06 Dec 2026 17:52:41 -0600</pubDate>
+      <sparkle:version>202612061747</sparkle:version>
+      <sparkle:shortVersionString>1.119.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>The Celestia Console (Overview, Tree in Simple and Advanced, Needs you, Activity, Clients, Git as a health line, Backups, Updates, Setup checks, Switches); Loki's checks with repo_sync and repo_describe; the Reach move tva.goback; the scheduler only adopts the old LaunchAgents when a real noc serve runs. Contract 37. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.119.0/Celestia-1.119.0.dmg" length="9351473" type="application/octet-stream" sparkle:edSignature="PhpqTmjvQGonqPuSw/NHzXR+/UcMRYZfUMhH2v9mmlBZEAQSs286VnjGvF/jbHMwzj6UigqssibPPfd/dDnwDw==" />
+    </item>
+    <item>
       <title>Version 1.118.0</title>
       <pubDate>Sun, 06 Dec 2026 16:19:08 -0600</pubDate>
       <sparkle:version>202612061614</sparkle:version>
