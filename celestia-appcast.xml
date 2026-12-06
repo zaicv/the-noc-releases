@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.118.0</title>
+      <pubDate>Sun, 06 Dec 2026 16:19:08 -0600</pubDate>
+      <sparkle:version>202612061614</sparkle:version>
+      <sparkle:shortVersionString>1.118.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>TVA: one scheduler runs the launchd jobs (backup, Revival, GodState, Moneta, the TVA calendar) with overlap, timeouts and pause-after-three-failures; every save is a version (versions_list, version_read, version_diff, version_restore); the Loom gives each repository a real-git copy at home with work-in-progress refs and big files on the NAS (repo_* tools); the Console's daemon side (needs, history, switches, groups) and Revival tools. Contract 36. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.118.0/Celestia-1.118.0.dmg" length="9087325" type="application/octet-stream" sparkle:edSignature="W55e2Y+xEHUXLhmRzJ7UWjPz+AY7fxLcZC3Vi29qkcSwDre7ysXwasqzQJVkL6amGos537goXdzFL9hZI8rbCQ==" />
+    </item>
+    <item>
       <title>Version 1.117.0</title>
       <pubDate>Sun, 06 Dec 2026 03:00:01 -0600</pubDate>
       <sparkle:version>202612060255</sparkle:version>
