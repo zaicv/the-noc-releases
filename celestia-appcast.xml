@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.117.0</title>
+      <pubDate>Sun, 06 Dec 2026 03:00:01 -0600</pubDate>
+      <sparkle:version>202612060255</sparkle:version>
+      <sparkle:shortVersionString>1.117.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Reach: Beings can show a live app view in a conversation, act through it, move the app on his screen and see what he is looking at (reach_find, reach_show, reach_do, reach_seen); a read of an app's data brings its view on its own. Contract 33. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.117.0/Celestia-1.117.0.dmg" length="8848556" type="application/octet-stream" sparkle:edSignature="/VHt46avh84NLliYsYSNUTo4B1bgBLlgiGXLETtNs4bcS1zRcXRUFRUWfSP3k55UWoyrrKCqgHgVpaKlxs0gAw==" />
+    </item>
+    <item>
       <title>Version 1.116.0</title>
       <pubDate>Sat, 05 Dec 2026 16:04:33 -0600</pubDate>
       <sparkle:version>202612051600</sparkle:version>
