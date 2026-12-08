@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.122.0</title>
+      <pubDate>Tue, 08 Dec 2026 12:53:28 -0600</pubDate>
+      <sparkle:version>202612081248</sparkle:version>
+      <sparkle:shortVersionString>1.122.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Open anything: Phoebe finds your lists, tasks, bills, events, threads and every screen, and opens them (contract 39). Delphi's vault tab keeps git health only. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.122.0/Celestia-1.122.0.dmg" length="9347732" type="application/octet-stream" sparkle:edSignature="g3y13NbU8hSKbwOvICyFQYzsqnbVNA9jt7NzcMAj4szYs9jfwhGJmaBB1LRO8BUFz1vi6KQT6QVj2T4KNV4dCQ==" />
+    </item>
+    <item>
       <title>Version 1.121.0</title>
       <pubDate>Mon, 07 Dec 2026 15:28:51 -0600</pubDate>
       <sparkle:version>202612071523</sparkle:version>
