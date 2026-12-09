@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.123.0</title>
+      <pubDate>Tue, 08 Dec 2026 19:57:02 -0600</pubDate>
+      <sparkle:version>202612081955</sparkle:version>
+      <sparkle:shortVersionString>1.123.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Contract 40: devices update live, open anything finds notes, Delphi's tab opens Tesseract's vault page. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.123.0/Celestia-1.123.0.dmg" length="9355053" type="application/octet-stream" sparkle:edSignature="THC14dBlQgvcpmCPIeaV9mn9aWAPVmL4OxtK2GHLcow7l1VfMMwZ7gEuM3aR2UTQZXEDq8V6k1artMaaL+uDBA==" />
+    </item>
+    <item>
       <title>Version 1.122.0</title>
       <pubDate>Tue, 08 Dec 2026 12:53:28 -0600</pubDate>
       <sparkle:version>202612081248</sparkle:version>
