@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.124.0</title>
+      <pubDate>Wed, 09 Dec 2026 10:49:39 -0600</pubDate>
+      <sparkle:version>202612091048</sparkle:version>
+      <sparkle:shortVersionString>1.124.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Home no longer freezes: nothing can hold its main thread, Loki's repo checks run in the background, Phoebe can open things on your screen by voice, and a rolled-back update no longer strands the next one. (shipped without the soak gate)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.124.0/Celestia-1.124.0.dmg" length="9383110" type="application/octet-stream" sparkle:edSignature="v4m2RxjSdEBAsJy7esTgq9PKVopAG9xQr5mLnhmucFy0ADWM9/6hMAjL3xOPgkbgN7Kg0G+vQ8/nxX1pjCqQAQ==" />
+    </item>
+    <item>
       <title>Version 1.123.0</title>
       <pubDate>Tue, 08 Dec 2026 19:57:02 -0600</pubDate>
       <sparkle:version>202612081955</sparkle:version>
