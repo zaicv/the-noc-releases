@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.125.0</title>
+      <pubDate>Thu, 10 Dec 2026 18:18:34 -0600</pubDate>
+      <sparkle:version>202612101813</sparkle:version>
+      <sparkle:shortVersionString>1.125.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Update gate: a build that answers /health but holds the main actor is rolled back, and a new build is watched for 60 minutes. A release a session ships installs without the 20-minute quiet wait. The nightly lane (noc nightly) runs the soak and harness at 03:10 and writes a morning report.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.125.0/Celestia-1.125.0.dmg" length="9424257" type="application/octet-stream" sparkle:edSignature="/jFc2N2LA7REmMs6HIzsdnypRFgvUHFkCnY4SSVqEqrVkI+HUB160BOnKMD4QME2rR6tY3QFeMQlPmjdk4yvAA==" />
+    </item>
+    <item>
       <title>Version 1.124.0</title>
       <pubDate>Wed, 09 Dec 2026 10:49:39 -0600</pubDate>
       <sparkle:version>202612091048</sparkle:version>
