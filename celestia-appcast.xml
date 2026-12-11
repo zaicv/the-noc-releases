@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.126.0</title>
+      <pubDate>Fri, 11 Dec 2026 07:44:13 -0600</pubDate>
+      <sparkle:version>202612110743</sparkle:version>
+      <sparkle:shortVersionString>1.126.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Speed: folder_files notes walks are memoized for 10 s, so clients stop re-walking the vault back to back.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.126.0/Celestia-1.126.0.dmg" length="9425504" type="application/octet-stream" sparkle:edSignature="a04nDVwhUMkerbmTzPDWpXS4fNTRmkrd69ZbtjVNHkSab72h9KKQikKyoFg4FhF/NZ/YS+J1viUUY+GWIDYvCw==" />
+    </item>
+    <item>
       <title>Version 1.125.0</title>
       <pubDate>Thu, 10 Dec 2026 18:18:34 -0600</pubDate>
       <sparkle:version>202612101813</sparkle:version>
