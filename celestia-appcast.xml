@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.129.0</title>
+      <pubDate>Sat, 19 Dec 2026 11:32:53 -0600</pubDate>
+      <sparkle:version>202612191128</sparkle:version>
+      <sparkle:shortVersionString>1.129.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Intersect Vaults: drop any file into a Being's Intersect; Delphi keeps a checked index of it that the Being always carries; names in its own library are no longer withheld; better recall.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.129.0/Celestia-1.129.0.dmg" length="9535096" type="application/octet-stream" sparkle:edSignature="2t70W66pjuw1jacNzcS0IgAiwKGSuUzm5cARhMZMB269F8/hZaXSGfZIsglqcLA6lJDqdY729k8Ma/3O0uy5AQ==" />
+    </item>
+    <item>
       <title>Version 1.128.0</title>
       <pubDate>Sat, 19 Dec 2026 02:28:20 -0600</pubDate>
       <sparkle:version>202612190223</sparkle:version>
