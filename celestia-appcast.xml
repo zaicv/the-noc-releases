@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.130.0</title>
+      <pubDate>Sat, 19 Dec 2026 12:52:45 -0600</pubDate>
+      <sparkle:version>202612191248</sparkle:version>
+      <sparkle:shortVersionString>1.130.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Intersects are the one way to a Being's files: looked up for every message, opened only through the Intersect, and named under the answer.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.130.0/Celestia-1.130.0.dmg" length="9549813" type="application/octet-stream" sparkle:edSignature="7wOCAYiUOIAev9gFhqcau+9GdKxqYPjW6KvAFf08sdYJ8SzPVtVpY59gLtIXmGEJv7BRb+++lDjIGgLj29uWAg==" />
+    </item>
+    <item>
       <title>Version 1.129.1</title>
       <pubDate>Sat, 19 Dec 2026 11:48:21 -0600</pubDate>
       <sparkle:version>202612191143</sparkle:version>
