@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.130.1</title>
+      <pubDate>Sat, 19 Dec 2026 13:07:31 -0600</pubDate>
+      <sparkle:version>202612191306</sparkle:version>
+      <sparkle:shortVersionString>1.130.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Check for Updates no longer does nothing while an update is waiting: the button installs it.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.130.1/Celestia-1.130.1.dmg" length="9562828" type="application/octet-stream" sparkle:edSignature="5+HSya4edlG7OQqZ3oHvfd9hOIH8iDxWRNBcpBQKJMyL5SJgUidANsDFEfMgRH7TSiR0kPDGSKvsbGgzXf29BA==" />
+    </item>
+    <item>
       <title>Version 1.130.0</title>
       <pubDate>Sat, 19 Dec 2026 12:52:45 -0600</pubDate>
       <sparkle:version>202612191248</sparkle:version>
