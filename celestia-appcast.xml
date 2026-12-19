@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.129.1</title>
+      <pubDate>Sat, 19 Dec 2026 11:48:21 -0600</pubDate>
+      <sparkle:version>202612191143</sparkle:version>
+      <sparkle:shortVersionString>1.129.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Intersect index: no longer drops true lines (Verbatim's location quirks are not a veto).</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.129.1/Celestia-1.129.1.dmg" length="9534365" type="application/octet-stream" sparkle:edSignature="PFfXQPZelUQ8QnE72phSzrvOA8hoz/fXLE3zg7jBsBaYvSgDis1HHw3Y8fYBUXqEz572InNuFeYTi3pbO8uXDg==" />
+    </item>
+    <item>
       <title>Version 1.129.0</title>
       <pubDate>Sat, 19 Dec 2026 11:32:53 -0600</pubDate>
       <sparkle:version>202612191128</sparkle:version>
