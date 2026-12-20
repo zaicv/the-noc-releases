@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.135.0</title>
+      <pubDate>Sun, 20 Dec 2026 16:40:08 -0600</pubDate>
+      <sparkle:version>202612201628</sparkle:version>
+      <sparkle:shortVersionString>1.135.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>iPhone feel (daemon half): one thread can go on with another Being (switch_to, a beingSwitch seam, pull_in); continuum_route returns where to read across the vault, threads, apps and the media library (from Saga's catalog); contract 46</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.135.0/Celestia-1.135.0.dmg" length="9618099" type="application/octet-stream" sparkle:edSignature="IY7jat5EHa5YLIKiLB+ON7KVI48efeAbUzz2wJSxKhRopKfobbyWkiAHImY/sXCnn/i+M8TW+C9U56jMlfYwDw==" />
+    </item>
+    <item>
       <title>Version 1.134.0</title>
       <pubDate>Sun, 20 Dec 2026 00:53:12 -0600</pubDate>
       <sparkle:version>202612200050</sparkle:version>
