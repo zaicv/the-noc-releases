@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.138.1</title>
+      <pubDate>Mon, 21 Dec 2026 11:56:03 -0600</pubDate>
+      <sparkle:version>202612211150</sparkle:version>
+      <sparkle:shortVersionString>1.138.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Ask finds files again: the search stays warm, waits for a cold start, and no longer stalls on app lookups</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.138.1/Celestia-1.138.1.dmg" length="9633337" type="application/octet-stream" sparkle:edSignature="MDwKTDeyyUsfhVG9jF+q0bd93+aHtRQjC0bg4lnFoZjPWAT9A4SBpZdrBKYogJXfpJ9L0KTMZZbzd6mjyfYNBQ==" />
+    </item>
+    <item>
       <title>Version 1.138.0</title>
       <pubDate>Mon, 21 Dec 2026 00:54:53 -0600</pubDate>
       <sparkle:version>202612210048</sparkle:version>
