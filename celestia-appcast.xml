@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.137.0</title>
+      <pubDate>Sun, 20 Dec 2026 23:35:44 -0600</pubDate>
+      <sparkle:version>202612202325</sparkle:version>
+      <sparkle:shortVersionString>1.137.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Ask void: continuum_route narrates its search into the thread, continuum_shadow reads a file's Continuum text, the Ask prompt makes Continuum the first move and quotes cited (contract 47)</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.137.0/Celestia-1.137.0.dmg" length="9628650" type="application/octet-stream" sparkle:edSignature="Rg053xJPlQ4SLBf+ULpeYazGVXkV4VguN7E291dN3QefkLktOHeBgVTlz9BAGjmZAq2AE1UV2b5AXccsdjXjDw==" />
+    </item>
+    <item>
       <title>Version 1.136.0</title>
       <pubDate>Sun, 20 Dec 2026 17:33:07 -0600</pubDate>
       <sparkle:version>202612201731</sparkle:version>
