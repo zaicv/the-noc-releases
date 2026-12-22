@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.139.1</title>
+      <pubDate>Tue, 22 Dec 2026 11:18:17 -0600</pubDate>
+      <sparkle:version>202612221117</sparkle:version>
+      <sparkle:shortVersionString>1.139.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Cerebro native: plain Claude in a Being's own folder (off until switched on), Stop that stops, a home that never freezes and answers every message, the search fix and memory round 2 (shared vector model, agents end when their home dies). Same code as 1.139.0, which the update gate rolled back while a build was running on the same Mac.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.139.1/Celestia-1.139.1.dmg" length="9766442" type="application/octet-stream" sparkle:edSignature="XamG1sLmYPRhXn2CXxnzVQ9cqFw4YvI2bdXiPDSH+16J1SM1JHXtiP5Nn24yD59vjFUVq6M/XHD0bemnHRFoAQ==" />
+    </item>
+    <item>
       <title>Version 1.139.0</title>
       <pubDate>Tue, 22 Dec 2026 10:56:18 -0600</pubDate>
       <sparkle:version>202612221050</sparkle:version>
