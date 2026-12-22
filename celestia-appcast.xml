@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.139.2</title>
+      <pubDate>Tue, 22 Dec 2026 15:26:00 -0600</pubDate>
+      <sparkle:version>202612221521</sparkle:version>
+      <sparkle:shortVersionString>1.139.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>A message to a Being is no longer read as one more old memory line: the wake is wrapped and closed, recalled lines are quoted as past records, and a seal says the next block is the message, named for whoever sent it. Also: dreams run one after another, the monthly Intersect refreshes and Delphi's weekly sweep ask first, automatic work stops at 70 % of the weekly limit, a backup skipped for low space is no failure. Light start and map exist but stay off.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.139.2/Celestia-1.139.2.dmg" length="9791894" type="application/octet-stream" sparkle:edSignature="4/aWOVBkFe1hkLz6h8O2wXTsNSaUckRxfkigmvrr5DyPB/U4wglZv7E40upwjX9ZMuMv/k2Do+dxU+IwtgwNBg==" />
+    </item>
+    <item>
       <title>Version 1.139.1</title>
       <pubDate>Tue, 22 Dec 2026 11:18:17 -0600</pubDate>
       <sparkle:version>202612221117</sparkle:version>
