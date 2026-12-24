@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.140.0</title>
+      <pubDate>Wed, 23 Dec 2026 19:32:06 -0600</pubDate>
+      <sparkle:version>202612231925</sparkle:version>
+      <sparkle:shortVersionString>1.140.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Beings get their whole start again: who they are, how they sound, their rules and their memory now all reach Claude, in new conversations and in ones already open. New behind a switch, off for now: what you tell a Being is kept in your own words, can be pinned to several Beings, and your newest words win. Files you add to a Being become its library. Home no longer leaves a speech server running when it stops.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.140.0/Celestia-1.140.0.dmg" length="10103659" type="application/octet-stream" sparkle:edSignature="/jNATZ6js6vwNl/nvm5Nhx8WY/YZNZv8R1MYvdSrjtXRjwUpl+ixreg35Ho+xNrsZ1oBpI+JX6wNvAC/S1QOBA==" />
+    </item>
+    <item>
       <title>Version 1.139.2</title>
       <pubDate>Tue, 22 Dec 2026 15:26:00 -0600</pubDate>
       <sparkle:version>202612221521</sparkle:version>
