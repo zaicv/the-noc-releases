@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.142.2</title>
+      <pubDate>Thu, 24 Dec 2026 16:07:02 -0600</pubDate>
+      <sparkle:version>202612241606</sparkle:version>
+      <sparkle:shortVersionString>1.142.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Pandora: a Being can't write into Mine by any route: queued approval, page title or undo.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.142.2/Celestia-1.142.2.dmg" length="10279335" type="application/octet-stream" sparkle:edSignature="gAFPupgNnikNw02zKo1dJ5HC162mgfCrUosUGIeZeC8muGWv1W5PVxYSxRzIFaJl6TjI+hWEMOy7Zuu2A8ulCQ==" />
+    </item>
+    <item>
       <title>Version 1.142.1</title>
       <pubDate>Thu, 24 Dec 2026 15:29:06 -0600</pubDate>
       <sparkle:version>202612241523</sparkle:version>
