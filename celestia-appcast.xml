@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.141.0</title>
+      <pubDate>Thu, 24 Dec 2026 00:26:22 -0600</pubDate>
+      <sparkle:version>202612240021</sparkle:version>
+      <sparkle:shortVersionString>1.141.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Every Being now searches its memory first, with one search for what you told it, what it remembers and its files. Ask what it knows about you and it answers at once. Notes you haven't confirmed are said as such.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.141.0/Celestia-1.141.0.dmg" length="10179137" type="application/octet-stream" sparkle:edSignature="fs+adfcIn8ilFe0bdbxb2dcuvxyYPAl8V5ZKq0H0BTjcY1qH7HjUwjyWZuCd9usNk4bpHllLtn5JlgAmZD1bDw==" />
+    </item>
+    <item>
       <title>Version 1.140.1</title>
       <pubDate>Wed, 23 Dec 2026 23:03:40 -0600</pubDate>
       <sparkle:version>202612232258</sparkle:version>
