@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.142.0</title>
+      <pubDate>Thu, 24 Dec 2026 14:49:34 -0600</pubDate>
+      <sparkle:version>202612241443</sparkle:version>
+      <sparkle:shortVersionString>1.142.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Pandora: every line says who wrote it, seals and put back, Mine is only yours, and Beings' voices from the speech server.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.142.0/Celestia-1.142.0.dmg" length="10278772" type="application/octet-stream" sparkle:edSignature="4V9Akt9epxIN5xlJykLJKmBlta+/ScfL4GmWPbCJRxH+1hBSZQ1+NlN2YmDlqxazjanXvPjqfUQk7pRGO40UCQ==" />
+    </item>
+    <item>
       <title>Version 1.141.0</title>
       <pubDate>Thu, 24 Dec 2026 00:26:22 -0600</pubDate>
       <sparkle:version>202612240021</sparkle:version>
