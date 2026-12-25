@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.143.0</title>
+      <pubDate>Fri, 25 Dec 2026 13:47:55 -0600</pubDate>
+      <sparkle:version>202612251342</sparkle:version>
+      <sparkle:shortVersionString>1.143.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Clio round 3: word-by-word writing credit, a Being's drafts wait for your Accept, AI layout that changes no word, sealed memories, instant voices.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.143.0/Celestia-1.143.0.dmg" length="10460477" type="application/octet-stream" sparkle:edSignature="0LZEsUjJsFt/X7Uxd4YhPoHsVp81TBdBFQBQHsPGFM1+dKeiD/HxwJFUGlf5F4oTxcDZf5owIT21PxQHtR+kCg==" />
+    </item>
+    <item>
       <title>Version 1.142.3</title>
       <pubDate>Fri, 25 Dec 2026 04:39:03 -0600</pubDate>
       <sparkle:version>202612250432</sparkle:version>
