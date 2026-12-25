@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.142.3</title>
+      <pubDate>Fri, 25 Dec 2026 04:39:03 -0600</pubDate>
+      <sparkle:version>202612250432</sparkle:version>
+      <sparkle:shortVersionString>1.142.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Pandora for Clio on the phone: folders, move, delete and marks; a moved page keeps its seal, history and notes.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.142.3/Celestia-1.142.3.dmg" length="10343431" type="application/octet-stream" sparkle:edSignature="0p86DdHlatmaxhaKUd13oT9iEey6uNRDSboX9Vs8ZSlyvYl78HhEaMzD1eOBlmNAyUa68PvX/afFFE0ih2r3Bw==" />
+    </item>
+    <item>
       <title>Version 1.142.2</title>
       <pubDate>Thu, 24 Dec 2026 16:07:02 -0600</pubDate>
       <sparkle:version>202612241606</sparkle:version>
