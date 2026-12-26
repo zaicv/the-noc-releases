@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.143.1</title>
+      <pubDate>Fri, 25 Dec 2026 20:50:23 -0600</pubDate>
+      <sparkle:version>202612252044</sparkle:version>
+      <sparkle:shortVersionString>1.143.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Pandora: a page's history follows real moves only, so a page that merely looks like another no longer takes its history. Checks: full harness run with the search benchmark step skipped (it has been under its own bar since December 24). Known reds, all older than this change: the two contract checks (contract number not raised in 1.143.0), the BEING.md count, the script allow-list and the anatomy check.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.143.1/Celestia-1.143.1.dmg" length="10468520" type="application/octet-stream" sparkle:edSignature="iTgjEezJuzc+hNFX85JjR2lg1El8bfH+jQDnLRXm760vN32Q2ssr1F/2uDY7pVzbxXXpJjRKgfGkuyriLy6zDw==" />
+    </item>
+    <item>
       <title>Version 1.143.0</title>
       <pubDate>Fri, 25 Dec 2026 13:47:55 -0600</pubDate>
       <sparkle:version>202612251342</sparkle:version>
