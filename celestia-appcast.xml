@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.144.0</title>
+      <pubDate>Sat, 26 Dec 2026 17:23:46 -0600</pubDate>
+      <sparkle:version>202612261717</sparkle:version>
+      <sparkle:shortVersionString>1.144.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Attach files to a library as live links, big files to the media drive, studied episodes that stop where you are, and tighter rules for what agents can open.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.144.0/Celestia-1.144.0.dmg" length="10585817" type="application/octet-stream" sparkle:edSignature="lbqa69Iai2Dl2a26ip0WbeMjKSZ9wq/lkqzRTGBt8ronC1MVTHVzH0OoEtVg+d6JivgSSeDuSuzH2NfMTxwfAQ==" />
+    </item>
+    <item>
       <title>Version 1.143.1</title>
       <pubDate>Fri, 25 Dec 2026 20:50:23 -0600</pubDate>
       <sparkle:version>202612252044</sparkle:version>
