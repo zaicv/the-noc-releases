@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.146.1</title>
+      <pubDate>Sun, 27 Dec 2026 14:25:32 -0600</pubDate>
+      <sparkle:version>202612271424</sparkle:version>
+      <sparkle:shortVersionString>1.146.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>The 1.146.0 code again, after the update gate rolled it back under build load. Saga's shelf: every disc written up, with its type, date, sizes and poster, for the iPhone's Activity tab. A job waiting for your answer is never called stale or closed for being quiet.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.146.1/Celestia-1.146.1.dmg" length="10613118" type="application/octet-stream" sparkle:edSignature="eYauNd7jAHKFDIG8X9LJ0qhol8HH1uTn1ycACyl7aAk16wFIM2t5x1hFiWMbd+EXZBoAn4fQ4TNAeTNgpQRcAg==" />
+    </item>
+    <item>
       <title>Version 1.146.0</title>
       <pubDate>Sun, 27 Dec 2026 14:16:22 -0600</pubDate>
       <sparkle:version>202612271410</sparkle:version>
