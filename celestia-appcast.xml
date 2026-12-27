@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.144.1</title>
+      <pubDate>Sat, 26 Dec 2026 18:40:26 -0600</pubDate>
+      <sparkle:version>202612261833</sparkle:version>
+      <sparkle:shortVersionString>1.144.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>A Being handed part of an episode is told so, and gets every scene in short.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.144.1/Celestia-1.144.1.dmg" length="10587654" type="application/octet-stream" sparkle:edSignature="Bura5JJlyyYaR49iIqLy1ZL+zWG8j1RAMlPXVddgqVA/BUr9uKODQhMTPo5T2QTNza0M/9SiOkx8feeaI9V8Dg==" />
+    </item>
+    <item>
       <title>Version 1.144.0</title>
       <pubDate>Sat, 26 Dec 2026 17:23:46 -0600</pubDate>
       <sparkle:version>202612261717</sparkle:version>
