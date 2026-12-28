@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.146.2</title>
+      <pubDate>Sun, 27 Dec 2026 20:55:11 -0600</pubDate>
+      <sparkle:version>202612272054</sparkle:version>
+      <sparkle:shortVersionString>1.146.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>A failed fabricator run can carry on in its own folder; it never skips an unapproved stop.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.146.2/Celestia-1.146.2.dmg" length="10625227" type="application/octet-stream" sparkle:edSignature="khRkeIW/vJ0iLzuHhH5aXHEuDmnBziUbfkgDiiWsIxSIm8my4zRwcJkOcQUESXG33jJ2ftZ1lP3JMdRmv9/QBA==" />
+    </item>
+    <item>
       <title>Version 1.146.1</title>
       <pubDate>Sun, 27 Dec 2026 14:25:32 -0600</pubDate>
       <sparkle:version>202612271424</sparkle:version>
