@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.147.0</title>
+      <pubDate>Mon, 28 Dec 2026 06:15:26 -0600</pubDate>
+      <sparkle:version>202612280608</sparkle:version>
+      <sparkle:shortVersionString>1.147.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Jarvis can now build the way Claude Code does on your Mac: your rules, skills and guards go with him. His timers and a usage limit pick the work back up on their own, also after a restart. Work he starts is his own: he hears back when it ends and can follow, steer or stop it. He can search repos you link to him, read only what you allow, and never hand out a key. Memory cards can carry more of your own words, and Claude's reading of them beneath, for you to confirm.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.147.0/Celestia-1.147.0.dmg" length="10738962" type="application/octet-stream" sparkle:edSignature="42rg+oWLJTat/Qg5A+2HPqv1ZyvrV0Gc2aZ7vy22BfzGb9PyGax7uqWi6GfEkFn/G4+5uC6jil/zey9X0X9lAg==" />
+    </item>
+    <item>
       <title>Version 1.146.2</title>
       <pubDate>Sun, 27 Dec 2026 20:55:11 -0600</pubDate>
       <sparkle:version>202612272054</sparkle:version>
