@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.147.3</title>
+      <pubDate>Mon, 28 Dec 2026 12:21:21 -0600</pubDate>
+      <sparkle:version>202612281215</sparkle:version>
+      <sparkle:shortVersionString>1.147.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>A new Jarvis chat is no longer stopped by the loop guard. A Claude login that can't sign in stays out and isn't announced in the chat. Each chat's usage can read its own login. A home update whose safety check doesn't start keeps trying and says so on Stack.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.147.3/Celestia-1.147.3.dmg" length="10773293" type="application/octet-stream" sparkle:edSignature="UcZxPgLD5XzKXOQSs1TrWWlLaAnDhUujwn9CClMRUXWC11On8KJ7Sv7jLPY/3CEMhjeWTzgb0xwLqGjI6hfKAA==" />
+    </item>
+    <item>
       <title>Version 1.147.2</title>
       <pubDate>Mon, 28 Dec 2026 08:25:47 -0600</pubDate>
       <sparkle:version>202612280819</sparkle:version>
