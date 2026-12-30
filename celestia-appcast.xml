@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.149.0</title>
+      <pubDate>Tue, 29 Dec 2026 22:04:37 -0600</pubDate>
+      <sparkle:version>202612292148</sparkle:version>
+      <sparkle:shortVersionString>1.149.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Usage that belongs to the right Claude account: a color and icon for each, when its numbers were read, and an optional live reading. Titles, filing, terminals and other background work run on the account you chose.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.149.0/Celestia-1.149.0.dmg" length="10851170" type="application/octet-stream" sparkle:edSignature="AI9Pvxpc11OJcixuo40GxWm9CY96tH6QKe0KibLlH738uJRL3p/J/QdlDQuAh7n+ticvpaN0OKiiaXbgaNwfBw==" />
+    </item>
+    <item>
       <title>Version 1.148.0</title>
       <pubDate>Tue, 29 Dec 2026 16:48:58 -0600</pubDate>
       <sparkle:version>202612291634</sparkle:version>
