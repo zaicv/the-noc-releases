@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.150.0</title>
+      <pubDate>Wed, 30 Dec 2026 00:33:52 -0600</pubDate>
+      <sparkle:version>202612300019</sparkle:version>
+      <sparkle:shortVersionString>1.150.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Pictures, films and sounds in chats: home keeps its own copy of what a chat delivers and of the pictures read while working, so they open on every device and still open later.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.150.0/Celestia-1.150.0.dmg" length="10886096" type="application/octet-stream" sparkle:edSignature="x492w3seKExOQbG/Id4tK/9ARbZLuke7BJiUoRnjonlLIQ1pnRRz0P7dMRoY/tbSWX/qSYGJ6bgOtcahtWwoBg==" />
+    </item>
+    <item>
       <title>Version 1.149.0</title>
       <pubDate>Tue, 29 Dec 2026 22:04:37 -0600</pubDate>
       <sparkle:version>202612292148</sparkle:version>
