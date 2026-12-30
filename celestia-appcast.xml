@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.151.0</title>
+      <pubDate>Wed, 30 Dec 2026 16:57:42 -0600</pubDate>
+      <sparkle:version>202612301646</sparkle:version>
+      <sparkle:shortVersionString>1.151.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>A question in a chat waits for your answer, photos you send stay with the chat, and a job cut off by a restart is no longer shown as running.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.151.0/Celestia-1.151.0.dmg" length="10892297" type="application/octet-stream" sparkle:edSignature="efXjALG5kDNvPjWTrXy7XPvmaiZEdju7rOC+hpxUpe+M76EXEvaN0LZfnsbTVHMDF3mNNEioGowJxJG24/vqBQ==" />
+    </item>
+    <item>
       <title>Version 1.150.0</title>
       <pubDate>Wed, 30 Dec 2026 00:33:52 -0600</pubDate>
       <sparkle:version>202612300019</sparkle:version>
