@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.152.0</title>
+      <pubDate>Thu, 31 Dec 2026 08:00:50 -0600</pubDate>
+      <sparkle:version>202612310748</sparkle:version>
+      <sparkle:shortVersionString>1.152.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>Muse at home: lights for Plex and for the music and film drive, what home knows of your music for the iPhone, and a night listening that stays off until you switch it on.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.152.0/Celestia-1.152.0.dmg" length="10924297" type="application/octet-stream" sparkle:edSignature="9OqtFFvk1s5OEwMWIVNho8PsTegPJCvrAU0mt1yPLOi48sLbWRMLCKfcEfvGlRZdwOCEoSP6+YNGmqlMzlbXBg==" />
+    </item>
+    <item>
       <title>Version 1.151.0</title>
       <pubDate>Wed, 30 Dec 2026 16:57:42 -0600</pubDate>
       <sparkle:version>202612301646</sparkle:version>
