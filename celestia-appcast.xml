@@ -5,6 +5,15 @@
     <description>Your vault, as a place in Finder.</description>
     <language>en</language>
     <item>
+      <title>Version 1.153.0</title>
+      <pubDate>Sat, 02 Jan 2027 03:45:32 -0600</pubDate>
+      <sparkle:version>202701020337</sparkle:version>
+      <sparkle:shortVersionString>1.153.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+      <description>One Phoebe: chats move to your other Claude accounts before anything else, and Phoebe waits for Claude instead of leaving it. A Being that joins a chat keeps its own model and limits. Every job is one record with true facts, and Phoebe knows what is running.</description>
+      <enclosure url="https://github.com/zaicv/the-noc-releases/releases/download/celestia-v1.153.0/Celestia-1.153.0.dmg" length="11058077" type="application/octet-stream" sparkle:edSignature="K+3Tg0bgn6jG5gSbN/pnKwtZce51FSVJ30rTl6duYFxnpFLHr1vkCtAfv0DmOEsEK55gG304++InwcdSDf2qDg==" />
+    </item>
+    <item>
       <title>Version 1.152.0</title>
       <pubDate>Thu, 31 Dec 2026 08:00:50 -0600</pubDate>
       <sparkle:version>202612310748</sparkle:version>
